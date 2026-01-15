@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact | Thomas McGee Development Inc.</title>
+  <meta name="description" content="Contact Thomas McGee Development Inc. via Contractor Foreman lead capture." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container">
+    <div class="nav">
+      <a class="brand" href="index.html">
+        <div class="mark"><span>TMD</span></div>
+        <div>Thomas McGee Development Inc.<small>Development · Construction · Advisory</small></div>
+      </a>
+      <nav class="menu">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="about.html">About</a>
+        <a data-nav href="services.html">Services</a>
+        <a data-nav href="projects.html">Projects</a>
+        <a data-nav class="cta" href="contact.html">Partner With Us</a>
+      </nav>
+      <button id="mobileToggle" class="mobileToggle" aria-label="Open menu">Menu</button>
+    </div>
+    <div id="mobileMenu" class="mobileMenu">
+      <a data-nav href="index.html">Home</a>
+      <a data-nav href="about.html">About</a>
+      <a data-nav href="services.html">Services</a>
+      <a data-nav href="projects.html">Projects</a>
+      <a data-nav class="cta" href="contact.html">Partner With Us</a>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <h1 class="h1" style="font-size:clamp(34px,4.3vw,54px)">Contact <em>TMD</em></h1>
+    <p class="subhead">Tell us what you’re building. We’ll follow up quickly.</p>
+    <div style="height:18px"></div>
+
+    <div class="card" style="padding:24px">
+      <!-- Contractor Foreman Embed: keep exactly as provided -->
+      <div style="background:#fff;border:2px solid #ccc;border-radius:4px;margin:0 auto;width:100%;max-width:520px;">
+        <div style="background:#ccc;color:#fff;font-size:1em;padding:.5em;text-align: center;">Contact Us</div>
+        <iframe src="https://embed.contractorforeman.com/lead_capture_form.php?params=d8zWmyhCwq53tWeGvbwcMNXKdxcqpuh5n1Nb32F152c0JriS83nDe9KyygzHG2tGT+7PI7hJPBTia18QtEB+bz66IxcAI+FgSTmjGsF5uYM="
+          style="border:0px;height:600px;width:100%;"
+          frameborder="0"
+          scrolling="no"></iframe>
+      </div>
+    </div>
+
+    <div style="height:16px"></div>
+    <div class="note">
+      Prefer email or phone? <br/>
+      <strong>Email:</strong> <a href="mailto:Camille@ThomasMcGeeDevInc.com">Camille@ThomasMcGeeDevInc.com</a> ·
+      <strong>Phone:</strong> <a href="tel:+19512372019">(951) 237-2019</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footerGrid">
+      <div>
+        <strong>Thomas McGee Development Inc.</strong><br/>
+        <small>California Contractor License #1117295 · Nationally Based · Los Angeles</small>
+        <div style="height:10px"></div>
+        <small>Email: <a href="mailto:Camille@ThomasMcGeeDevInc.com">Camille@ThomasMcGeeDevInc.com</a> · Phone: <a href="tel:+19512372019">(951) 237-2019</a></small>
+      </div>
+      <div class="socials">
+        <a class="pill" href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a class="pill" href="#" aria-label="Instagram">Instagram</a>
+        <a class="pill" href="#" aria-label="YouTube">YouTube</a>
+      </div>
+    </div>
+    <div style="height:10px"></div>
+    <small>© 2025 Thomas McGee Development Inc. All rights reserved.</small>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
